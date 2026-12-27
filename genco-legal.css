@@ -262,3 +262,10 @@ strong { color: var(--text); font-weight: 700; }
   .sec, .hl { border-color: #ccc; background: #fff; break-inside: avoid; }
   .sec p, .sec li, .hl span { color: #222; }
 }
+
+/* Yeni Genco renkleri */
+:root { --bg: #0b0b0c; --bg2: #1d1d20; --card: #161618; --brand: #0e7f7c; --accent: #5fdad3; --accent3: #5fdad3; --text: #fff; --text2: #c6c6cc; --text3: #9a9aa2; --glow1: transparent; --border-strong: rgba(95, 218, 211, .4); --font-head: system-ui, sans-serif; --font-body: system-ui, sans-serif; }
+@media (prefers-color-scheme: light) { :root { --bg: #f4f7f7; --bg2: #f4f7f7; --card: #fff; --accent: #0a6f78; --accent3: #0a6f78; --text: #08283a; --text2: #48636c; --text3: #5f757c; --border-strong: rgba(10, 111, 120, .35); } }
+.hero h1 { max-width: none; font-size: clamp(30px, 5vw, 48px); line-height: 1.12; }
+mark { background: #ffd23f; color: #221a00; padding: 1px 5px; border-radius: 5px; font-weight: 700; }
+@media (max-width: 560px) { .topbar-in { gap: 8px; padding: 10px 12px; } .nav a { padding: 8px 9px; } }
